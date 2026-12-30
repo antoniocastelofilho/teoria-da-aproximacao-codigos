@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS
+.DS_Store
+
+# Notas pessoais, que não vão para o GitHub
+PUBLICAR.md
