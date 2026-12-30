@@ -2,6 +2,8 @@
 
 Códigos em Python do livro *Teoria da Aproximação*, de Antonio Castelo Filho. São 38 códigos dos métodos, iguais às listagens impressas, e os 11 programas que geram as figuras e os números das tabelas.
 
+English version: the codes of the English edition, *Approximation Theory*, are in the folder [english](english/README.md).
+
 ## Como começar
 
 É preciso ter Python 3 com NumPy, SciPy e Matplotlib. No Terminal, dentro desta pasta:
@@ -25,6 +27,7 @@ Cada programa em `exemplos/` usa os códigos de um capítulo e mostra os resulta
 | `exemplos/` | um programa curto por capítulo, para ver os códigos funcionando |
 | `Codigos/figuras/` | os programas que geram as figuras e os números das tabelas |
 | `Figuras/` | as figuras do livro, em PDF |
+| `english/` | os mesmos códigos, exemplos e figuras, da edição em inglês |
 
 ## Onde está cada código
 
